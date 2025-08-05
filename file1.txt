@@ -1,1 +1,3 @@
 added in feature branch
+[new-feature 14b82c3] adding new branch
+ 1 file changed, 1 insertion(+), 1 deletion(-)
