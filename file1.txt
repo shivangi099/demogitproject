@@ -1,3 +1,6 @@
 added in feature branch
 [new-feature 14b82c3] adding new branch
  1 file changed, 1 insertion(+), 1 deletion(-)
+[new-feature 7bf8e68] resolved conflict and merge
+ 1 file changed, 2 insertions(+)
+"this is shivangi" 
